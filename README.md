@@ -7,3 +7,6 @@ HandGestureAuth/
 └── requirements.txt             # Python dependencies
 
 pip install opencv-python mediapipe pillow #install the dependencies
+
+
+wjqb uwyc nwal vkkx
